@@ -1,0 +1,1 @@
+import{H as e,L as t}from"./TraceChainContext-C4qi9dia.js";var n=e(t(),1);function r({title:e}){return(0,n.useEffect)(()=>{document.title=`TraceChain | ${e}`},[e]),null}export{r as t};
